@@ -35,17 +35,17 @@ Example:
 isNumberEven_five_shouldReturnFalse
 ```
 
-## Spotless
-We use Spotless to maintain the Java/Kotlin coding style in the codebase. Run the following command to check the codebase:
+# Code formatting
 
-```
-./gradlew spotlessCheck
-```
+## Spotless license update and formatting
 
-and run the following command to apply fixes to the violations:
+Spotless is a general-purpose formatting plugin that we are using to manage our file formatting and license addition to 
+our project files. Read more about the spotless integration [here](https://github.com/diffplug/spotless/tree/main/plugin-maven)
 
-```
-./gradlew spotlessApply
+#### How to use 
+1. `mvn spotless:check` -- Helps check for files that aren't formatted as the formatting plugin requires. 
+2. `mvn spotless:apply` -- Applies the formatting and adds license headers to the project files. 
+
 ```
 # Code Reviews
 
